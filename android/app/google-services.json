@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550478518127",
+    "project_id": "together-chat-app-61b8a",
+    "storage_bucket": "together-chat-app-61b8a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550478518127:android:919b24929468923a61ba9a",
+        "android_client_info": {
+          "package_name": "com.example.together_chat_aap"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAzLd_ELjRsrjLnGwj2S5jwNpm5kwVTdcc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
